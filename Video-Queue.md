@@ -1,3 +1,4 @@
 - TQQQ Buy the Dip 
 - Minervini Trend Filter
+- Expected Win Rate% / Payoff Ratio of Trend Following
 - Nick Radge Breakout
