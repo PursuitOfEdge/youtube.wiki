@@ -1,0 +1,3 @@
+- TQQQ Buy the Dip 
+- Minervini Trend Filter
+- Nick Radge Breakout
